@@ -1,5 +1,11 @@
 # go-sazae-tflite
 
+> **This repository is archived.** TensorFlow Lite has been succeeded by
+> LiteRT, and this project now lives on as
+> [go-sazae-litert](https://github.com/mattn/go-sazae-litert), which runs the
+> same model with [go-litert](https://github.com/mattn/go-litert) and
+> builds without cgo.
+
 Predict the hand Sazae-san will play in next week's janken (rock-paper-
 scissors at the end of every サザエさん episode) with a neural network, in Go
 only — and get told what to play against her.
